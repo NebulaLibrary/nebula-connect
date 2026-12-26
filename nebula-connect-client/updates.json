@@ -1,0 +1,106 @@
+{
+  "releases": {
+    "0.1.0": {
+      "release_url": "https://github.com/NebulaLibrary/nebula-connect/releases/tag/v0.1.0",
+      "base_url": "https://github.com/NebulaLibrary/nebula-connect/releases/download/v0.1.0",
+      "checksums_file": "SHA256SUMS.txt",
+      "signature_file": "SHA256SUMS.txt.sig",
+      "published": false
+    }
+  },
+  "platforms": {
+    "android": {
+      "stable": {
+        "version": "0.1.0",
+        "mandatory": false,
+        "downloads": {
+          "universal": {
+            "file": "Nebula-Connect-Android-universal.apk"
+          },
+          "arm64-v8a": {
+            "file": "Nebula-Connect-Android-arm64-v8a.apk"
+          },
+          "armeabi-v7a": {
+            "file": "Nebula-Connect-Android-armeabi-v7a.apk"
+          },
+          "x86_64": {
+            "file": "Nebula-Connect-Android-x86_64.apk"
+          }
+        }
+      },
+      "latest": {
+        "version": "0.1.0",
+        "mandatory": false,
+        "downloads": {
+          "universal": {
+            "file": "Nebula-Connect-Android-universal.apk"
+          },
+          "arm64-v8a": {
+            "file": "Nebula-Connect-Android-arm64-v8a.apk"
+          },
+          "armeabi-v7a": {
+            "file": "Nebula-Connect-Android-armeabi-v7a.apk"
+          },
+          "x86_64": {
+            "file": "Nebula-Connect-Android-x86_64.apk"
+          }
+        }
+      }
+    },
+    "windows": {
+      "version": "0.1.0",
+      "mandatory": false,
+      "downloads": {
+        "archive-x64": {
+          "file": "Nebula-Connect-Windows-x64.zip"
+        },
+        "installer-x64": {
+          "file": "Nebula-Connect-Windows-Setup-x64.exe"
+        }
+      }
+    },
+    "linux": {
+      "version": "0.1.0",
+      "mandatory": false,
+      "downloads": {
+        "amd64": {
+          "file": "Nebula-Connect-Linux-amd64.tar.gz"
+        },
+        "arm64": {
+          "file": "Nebula-Connect-Linux-arm64.tar.gz"
+        },
+        "appimage-amd64": {
+          "file": "Nebula-Connect-Linux-x86_64.AppImage"
+        },
+        "appimage-arm64": {
+          "file": "Nebula-Connect-Linux-aarch64.AppImage"
+        },
+        "deb-amd64": {
+          "file": "Nebula-Connect-Linux-amd64.deb"
+        },
+        "deb-arm64": {
+          "file": "Nebula-Connect-Linux-arm64.deb"
+        },
+        "rpm-amd64": {
+          "file": "Nebula-Connect-Linux-x86_64.rpm"
+        },
+        "rpm-arm64": {
+          "file": "Nebula-Connect-Linux-aarch64.rpm"
+        }
+      }
+    },
+    "macos": {
+      "version": "0.1.0",
+      "mandatory": false,
+      "downloads": {
+        "archive": {
+          "file": "Nebula-Connect-macOS.tar.gz"
+        },
+        "installer": {
+          "file": "Nebula-Connect-macOS.dmg"
+        }
+      }
+    }
+  },
+  "announcements": []
+}
