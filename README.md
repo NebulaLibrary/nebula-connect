@@ -1,19 +1,26 @@
 # Nebula Connect — Downloads
 
-Download the latest Nebula Connect app from the **Releases** section:
+## Android Beta 0.1.0
 
-[Latest download](https://github.com/NebulaLibrary/nebula-connect/releases/latest)
+The current public beta is available for Android. Download the APK variant that matches your device:
 
-## Linux
+| Package | Download |
+|---|---|
+| Universal (works across supported ABIs; larger file) | [APK](https://github.com/NebulaLibrary/nebula-connect/releases/latest/download/Nebula-Connect-Android-universal.apk) |
+| ARM64 (most modern Android phones) | [APK](https://github.com/NebulaLibrary/nebula-connect/releases/latest/download/Nebula-Connect-Android-arm64-v8a.apk) |
+| ARMv7 (older 32-bit ARM devices) | [APK](https://github.com/NebulaLibrary/nebula-connect/releases/latest/download/Nebula-Connect-Android-armeabi-v7a.apk) |
+| x86_64 (Android x86 devices/emulators) | [APK](https://github.com/NebulaLibrary/nebula-connect/releases/latest/download/Nebula-Connect-Android-x86_64.apk) |
 
-Download the package that matches your system from the latest release. Available formats include `.deb`, `.rpm`, AppImage, and a portable `.tar.gz` archive for x86-64 and ARM64.
+For most current phones, choose **ARM64**. Use **Universal** if you are unsure which ABI your device supports.
 
-## macOS
+## Windows, Linux and macOS
 
-Download `Nebula-Connect-macOS.dmg`, open it, and move **Nebula Connect.app** to Applications. This build is ad-hoc signed and is not notarized with an Apple Developer ID; macOS may require you to approve it in Privacy & Security before first launch.
+Desktop packages are not included in this beta. They will appear here after their platform-specific build, credential-storage and distribution-signing work is complete.
 
-## Windows and Android
+## Service compatibility
 
-Use the matching installer or APK listed in the latest release.
+Nebula Connect is an independent third-party client, not a Mozilla product. Mozilla's built-in Firefox IP Protection is intended to protect Firefox traffic; this client's whole-device TUN integration is unofficial and is not a Mozilla-supported whole-device VPN. Service availability, quota and account limits are controlled by Mozilla and may change. Use the service only in accordance with its applicable terms.
 
-License: this project is distributed under GPL-3.0; see [LICENSE](LICENSE). The development Git repository, issues, pull requests and commit history are private. Because this project is GPL-3.0, each release also includes a **Corresponding Source** archive (`Nebula-Connect-<version>-Source.tar.gz`) containing the exact buildable source and build scripts for that release. It is published as a separate download asset, not as a browsable development repository. Release files include SHA-256 checksums and a signed checksum manifest used by the app's update verifier.
+## Source and licenses
+
+Nebula Connect is distributed under GPL-3.0; see [LICENSE](LICENSE). The separately bundled Aether WARP engine is licensed under AGPL-3.0. Each release includes the exact corresponding source archives for both components, SHA-256 checksums and a signed checksum manifest used for update verification. The development Git repository, issues, pull requests and commit history remain private.
