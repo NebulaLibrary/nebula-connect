@@ -5,7 +5,7 @@
       "base_url": "https://github.com/NebulaLibrary/nebula-connect/releases/download/v0.1.0",
       "checksums_file": "SHA256SUMS.txt",
       "signature_file": "SHA256SUMS.txt.sig",
-      "published": false
+      "published": true
     }
   },
   "platforms": {
